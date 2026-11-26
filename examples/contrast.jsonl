@@ -1,0 +1,5 @@
+{"at": 1, "kind": "publish", "id": "a1", "topic": "x", "body": "abcdefgh"}
+{"at": 2, "kind": "ack", "group": "r", "id": "a1", "through": 8}
+{"at": 3, "kind": "ack", "group": "s", "id": "a1", "through": 8}
+{"at": 4, "kind": "abandon", "group": "q", "id": "a1"}
+{"at": 5, "kind": "publish", "id": "a2", "topic": "z", "body": "distinct"}

@@ -1,0 +1,13 @@
+{"at": 1, "kind": "publish", "id": "p1", "topic": "x", "body": "abcdefghijklmnop"}
+{"at": 2, "kind": "publish", "id": "p2", "topic": "y", "body": "abcdefghijklmnop"}
+{"at": 3, "kind": "take", "group": "r", "id": "p1", "through": 8}
+{"at": 4, "kind": "ack", "group": "r", "id": "p1", "through": 5}
+{"at": 5, "kind": "pause", "group": "s"}
+{"at": 6, "kind": "abandon", "group": "q", "id": "p1"}
+{"at": 7, "kind": "filter", "group": "r", "topics": ["z"]}
+{"at": 8, "kind": "publish", "id": "p3", "topic": "y", "body": "new-length-10"}
+{"at": 10, "kind": "resume", "group": "s"}
+{"at": 11, "kind": "take", "group": "s", "id": "p2", "through": 8}
+{"at": 12, "kind": "ack", "group": "s", "id": "p2", "through": 8}
+{"at": 13, "kind": "restart"}
+{"at": 14, "kind": "take", "group": "r", "id": "p1", "through": 16}

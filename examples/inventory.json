@@ -1,0 +1,26 @@
+{
+  "disk": 24,
+  "egress": 16,
+  "window": 10,
+  "groups": {
+    "r": {
+      "agreement": "required",
+      "topics": [
+        "x"
+      ]
+    },
+    "q": {
+      "agreement": "best",
+      "topics": [
+        "x"
+      ]
+    },
+    "s": {
+      "agreement": "required",
+      "topics": [
+        "y",
+        "x"
+      ]
+    }
+  }
+}
